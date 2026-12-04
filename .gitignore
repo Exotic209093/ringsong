@@ -1,0 +1,9 @@
+# test output
+.playwright-mcp/
+node_modules/
+
+# Copyrighted audio must not be published. Only the Creative Commons tracks listed in music/CREDITS.txt are tracked.
+music/*
+!music/Kevin MacLeod - *.mp3
+!music/CREDITS.txt
+!music/README.txt

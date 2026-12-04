@@ -1,0 +1,17 @@
+Music credits
+
+All files in this folder named "Kevin MacLeod - <Title>.mp3" are by Kevin MacLeod (incompetech.com),
+licensed under Creative Commons: By Attribution 4.0
+https://creativecommons.org/licenses/by/4.0/
+
+The licence allows use in a published game, including a commercial one, as long as this credit is shown.
+
+Tracks: Amazing Plan, Bossa Antigua, Carefree, Fluffing a Duck, Funkorama, Getting it Done, Happy Bee,
+Hyperfun, Investigations, Itty Bitty 8 Bit, Life of Riley, Local Forecast - Elevator, Marty Gots a Plan,
+Merry Go, Monkeys Spinning Monkeys, Pixel Peeker Polka - faster, Pixelland, Quirky Dog, Run Amok,
+Scheming Weasel faster, Sneaky Adventure, Sneaky Snitch, Spazzmatica Polka, The Builder,
+Voxel Revolution, Wallpaper.
+
+Downloaded 2026-12-04 from https://incompetech.com/music/royalty-free/mp3-royaltyfree/
+
+"Congfei Wei - Bluestone Alley.mp3" is NOT covered by this licence. It is copyrighted and is here for testing only.
